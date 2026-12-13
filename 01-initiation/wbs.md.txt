@@ -1,0 +1,31 @@
+# Work Breakdown Structure (WBS) — TaskFlow v1.0 (MVP)
+
+Bu belge, **TaskFlow v1.0** projesinin Project Charter kapsamında belirlenen **8 haftalık (40 iş günü)** teslimat planını yönetilebilir iş paketlerine ayırmaktadır.
+
+---
+
+## 1. Hiyerarşik WBS Ağacı
+
+```text
+TaskFlow v1.0 (MVP) — [Toplam: 40 İş Günü]
+├── 1.0 Proje Başlatma ve Planlama [4 Gün]
+│   ├── 1.1 Project Charter ve Kapsam Tanımı
+│   ├── 1.2 Paydaş Analizi ve RACI Matrisi
+│   └── 1.3 WBS ve Sprint Yol Haritası
+├── 2.0 Analiz ve Sistem Tasarımı [6 Gün]
+│   ├── 2.1 Fonksiyonel Gereksinimler ve Product Backlog (User Stories)
+│   ├── 2.2 Sistem Mimarisi, Veritabanı Şeması ve REST API Sözleşmesi
+│   └── 2.3 Arayüz Tel Kafesleri (UI/UX Wireframes)
+├── 3.0 Yazılım Geliştirme (Core MVP) [18 Gün]
+│   ├── 3.1 Kullanıcı Kaydı, Giriş ve Rol Bazlı Yetkilendirme (RBAC)
+│   ├── 3.2 Proje ve Görev (Task) CRUD Modülü
+│   ├── 3.3 Sürükle-Bırak Kanban Görev Panosu
+│   └── 3.4 Yönetici Özet ve Gecikme Raporlama Ekranı
+├── 4.0 Kalite Güvence (QA) ve Test [8 Gün]
+│   ├── 4.1 Test Planı ve UAT Test Senaryolarının Hazırlanması
+│   ├── 4.2 Fonksiyonel, Entegrasyon ve REST API Testleri
+│   └── 4.3 Kullanıcı Kabul Testi (UAT) ve Hata Giderme (Bug Fix)
+└── 5.0 Canlıya Geçiş ve Kapanış [4 Gün]
+    ├── 5.1 Docker Konteynerizasyon ve CI/CD Pipeline Kurulumu
+    ├── 5.2 Canlı Ortama Alım (Production Release v1.0) ve Sürüm Notları
+    └── 5.3 Sprint Retrospective ve Proje Kapanış Raporu
